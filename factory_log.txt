@@ -1,0 +1,4 @@
+Proje: WebSitem
+Tip: web
+Dil: python
+Tarih: 2026-07-24T00:37:01.704371
